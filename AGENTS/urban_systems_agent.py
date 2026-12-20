@@ -1,1 +1,7 @@
-ROLE='urban systems planning'
+from AGENTS.review import prepare_review
+
+ROLE = "urban systems planning"
+
+
+def run(case: dict) -> dict:
+    return prepare_review(ROLE, case)
